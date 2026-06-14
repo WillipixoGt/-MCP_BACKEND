@@ -34,7 +34,7 @@ API REST en Node.js/Express con métricas de rendimiento instrumentadas con Prom
 ## Instalación
 
 ```bash
-git clone https://github.com/JxsueMd16/MCP_BACKEND.git
+git clone https://github.com/WillipixoGt/MCP_BACKEND.git
 cd MCP_BACKEND
 npm install
 ```
@@ -76,31 +76,35 @@ Servidor disponible en `http://localhost:3000`.
 ## Endpoints
 
 ### Healthcheck
-| Método | Ruta | Descripción |
-|---|---|---|
-| `GET` | `/health` | Estado del servidor |
+
+| Método | Ruta      | Descripción         |
+| ------ | --------- | ------------------- |
+| `GET`  | `/health` | Estado del servidor |
 
 ### Autenticación
-| Método | Ruta | Body |
-|---|---|---|
+
+| Método | Ruta                 | Body                         |
+| ------ | -------------------- | ---------------------------- |
 | `POST` | `/api/auth/register` | `{ nombre, usuario, clave }` |
-| `POST` | `/api/auth/login` | `{ usuario, clave }` |
+| `POST` | `/api/auth/login`    | `{ usuario, clave }`         |
 
 ### Biblioteca
-| Método | Ruta | Descripción |
-|---|---|---|
-| `GET` | `/api/biblioteca/libros` | Listar libros |
-| `POST` | `/api/biblioteca/libros` | Crear libro |
-| `PUT` | `/api/biblioteca/libros/:id` | Actualizar libro |
-| `DELETE` | `/api/biblioteca/libros/:id` | Eliminar libro |
-| `GET` | `/api/biblioteca/categorias` | Listar categorías |
-| `POST` | `/api/biblioteca/categorias` | Crear categoría |
+
+| Método   | Ruta                         | Descripción       |
+| -------- | ---------------------------- | ----------------- |
+| `GET`    | `/api/biblioteca/libros`     | Listar libros     |
+| `POST`   | `/api/biblioteca/libros`     | Crear libro       |
+| `PUT`    | `/api/biblioteca/libros/:id` | Actualizar libro  |
+| `DELETE` | `/api/biblioteca/libros/:id` | Eliminar libro    |
+| `GET`    | `/api/biblioteca/categorias` | Listar categorías |
+| `POST`   | `/api/biblioteca/categorias` | Crear categoría   |
 
 ### Métricas
-| Método | Ruta | Descripción |
-|---|---|---|
-| `GET` | `/metrics` | Métricas en formato Prometheus |
-| `GET` | `/api/gemini/metrics` | Análisis de métricas con Gemini AI |
+
+| Método | Ruta                  | Descripción                        |
+| ------ | --------------------- | ---------------------------------- |
+| `GET`  | `/metrics`            | Métricas en formato Prometheus     |
+| `GET`  | `/api/gemini/metrics` | Análisis de métricas con Gemini AI |
 
 ---
 
@@ -117,9 +121,3 @@ MCP_BACKEND/
 ├── package.json
 └── README.md
 ```
-
----
-
-## Contacto
-
-[![Gmail](https://img.shields.io/badge/josuemorandelacruz16@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:josuemorandelacruz16@gmail.com)
